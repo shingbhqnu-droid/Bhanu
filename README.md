@@ -1,1 +1,3 @@
-github.com/shingbhqnu-droid/Bhanu/edit/main/README.md link
+# BHANU 
+नमस्ते मैं भानु हूं 
+मैं gitup सीख रहा हूं 
